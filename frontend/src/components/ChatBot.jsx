@@ -11,7 +11,7 @@ const ChatBot = () => {
 
   // 1. Initialize Gemini API
   // Replace 'YOUR_GEMINI_API_KEY' with your actual key from Google AI Studio
-  const genAI = new GoogleGenerativeAI("AIzaSyA7IQKjtWyde7x9xYTzcLoBbeLXeY-30wI");
+  const genAI = new GoogleGenerativeAI("");
   const model = genAI.getGenerativeModel({ model: "models/gemini-2.5-flash" });
 
   const scrollToBottom = () => {
